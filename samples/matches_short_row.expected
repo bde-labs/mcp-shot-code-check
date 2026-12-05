@@ -1,0 +1,3 @@
+short-row 20260102-M-Synth_Open-SF-Player_Gamma-Player_Delta match row 2: expected 15 fields, got 13
+summary: points=7 matches=2 checked_winners=7 skipped_no_ending=0 skipped_whole_point=0 errors=1 info=0
+counts: bad-code=0 serve-pair=0 winner-parity=0 file-shape=0 short-row=1 bad-format-code=0 undocumented-form=0

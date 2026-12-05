@@ -1,0 +1,31 @@
+#!/usr/bin/env bash
+set -eu
+cd "$(dirname "$0")"
+python3 -B -m unittest discover -s tests
+for name in clean bad_code serve_pair winner_parity file_shape short_row_points undocumented_form matches_short_row matches_bad_format; do
+    case "$name" in
+        clean|undocumented_form) expected=0 ;;
+        *) expected=1 ;;
+    esac
+    case "$name" in
+        matches_*) set -- samples/clean.csv --matches "samples/$name.csv" ;;
+        *) set -- "samples/$name.csv" ;;
+    esac
+    set +e
+    python3 -B -m mcp_shot_code_check "$@" | diff -u "samples/$name.expected" -
+    statuses=("${PIPESTATUS[@]}")
+    set -e
+    [ "${statuses[0]}" -eq "$expected" ]
+    [ "${statuses[1]}" -eq 0 ]
+done
+for scenario in wrong_header matches_wrong_header missing_file missing_args; do
+    case "$scenario" in
+        wrong_header) set -- samples/wrong_header.csv ;;
+        matches_wrong_header) set -- samples/clean.csv --matches samples/matches_wrong_header.csv ;;
+        missing_file) set -- samples/nonexistent.csv ;;
+        missing_args) set -- ;;
+    esac
+    status=0
+    python3 -B -m mcp_shot_code_check "$@" >/dev/null 2>/dev/null || status=$?
+    [ "$status" -eq 2 ]
+done

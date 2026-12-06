@@ -1,0 +1,5 @@
+undocumented-form 20260101-M-Synth_Open-F-Player_Alpha-Player_Beta pt 1: [info] misplaced '+' in 1st '6b29f1+f3i#'
+undocumented-form 20260101-M-Synth_Open-F-Player_Alpha-Player_Beta pt 2: [info] '!' inside rally in 1st '4f39b!3d#'
+undocumented-form 20260101-M-Synth_Open-F-Player_Alpha-Player_Beta pt 3: [info] reversed ending '@d' in 1st '6f2@d'
+summary: points=3 matches=0 checked_winners=3 skipped_no_ending=0 skipped_whole_point=0 errors=0 info=3
+counts: bad-code=0 serve-pair=0 winner-parity=0 file-shape=0 short-row=0 bad-format-code=0 undocumented-form=3

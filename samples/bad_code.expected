@@ -1,0 +1,4 @@
+bad-code 20260101-M-Synth_Open-F-Player_Alpha-Player_Beta pt 1: invalid 1st code '4Z*'
+bad-code 20260101-M-Synth_Open-F-Player_Alpha-Player_Beta pt 2: invalid 1st code '5!#'
+summary: points=2 matches=0 checked_winners=0 skipped_no_ending=0 skipped_whole_point=0 errors=2 info=0
+counts: bad-code=2 serve-pair=0 winner-parity=0 file-shape=0 short-row=0 bad-format-code=0 undocumented-form=0

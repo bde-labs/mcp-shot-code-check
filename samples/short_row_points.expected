@@ -1,0 +1,3 @@
+short-row 20260101-M-Synth_Open-F-Player_Alpha-Player_Beta pt 2: expected 14 fields, got 12 (line 3)
+summary: points=2 matches=0 checked_winners=1 skipped_no_ending=0 skipped_whole_point=0 errors=1 info=0
+counts: bad-code=0 serve-pair=0 winner-parity=0 file-shape=0 short-row=1 bad-format-code=0 undocumented-form=0

@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mcp-shot-code-check"
+version = "0.1.0"
+description = "Offline validator for Match Charting Project tennis CSV structure, shot-code grammar, serve pairs, and winner parity."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+keywords = ["tennis", "match-charting-project", "shot-codes", "csv", "parser", "validation", "cli", "offline"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Software Development :: Quality Assurance",
+]
+dependencies = []
+
+[project.scripts]
+mcp-shot-code-check = "mcp_shot_code_check.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/mcp-shot-code-check"
+Repository = "https://github.com/bde-labs/mcp-shot-code-check"
+Issues = "https://github.com/bde-labs/mcp-shot-code-check/issues"
+
+[tool.setuptools.packages.find]
+include = ["mcp_shot_code_check*"]

@@ -1,0 +1,5 @@
+bad-format-code 20260101-M-Synth_Open-F-Player_Alpha-Player_Beta match row 1: Final TB? 'A ' not in allowed set
+bad-format-code 20260102-M-Synth_Open-SF-Player_Gamma-Player_Delta match row 2: Best of '7' not in allowed set
+bad-format-code 20260102-M-Synth_Open-SF-Player_Gamma-Player_Delta match row 2: Final TB? 'Z' not in allowed set
+summary: points=7 matches=2 checked_winners=7 skipped_no_ending=0 skipped_whole_point=0 errors=3 info=0
+counts: bad-code=0 serve-pair=0 winner-parity=0 file-shape=0 short-row=0 bad-format-code=3 undocumented-form=0
